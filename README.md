@@ -8,4 +8,4 @@ node --experimental-strip-types src/cli.ts domains.txt --types A,CNAME --concurr
 
 Output columns are domain,type,status,value,error.
 
-`--timeout` is milliseconds per lookup; `--out` writes the CSV to a file.
+`--timeout` is milliseconds per lookup; `--out` writes the CSV to a file. The process exits 1 when any lookup fails and 2 on usage errors.
